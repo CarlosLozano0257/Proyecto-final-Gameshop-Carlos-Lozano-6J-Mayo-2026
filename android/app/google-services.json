@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "303722263504",
+    "project_id": "gameshop-9decd",
+    "storage_bucket": "gameshop-9decd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:303722263504:android:e854e68d987d247d64bfd5",
+        "android_client_info": {
+          "package_name": "com.example.gameshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAd5fzvV7sJvAEzN9s51-gL53ToieK4Zx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
